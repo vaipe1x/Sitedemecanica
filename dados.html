@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bololo Mecânica | Serviços e preços</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* CSS interno: estilização específica da tabela, conforme solicitado. */
+    .tabela-servicos {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      color: #222;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .tabela-servicos th {
+      background: #d9232e;
+      color: #fff;
+      padding: 16px;
+      text-align: left;
+    }
+
+    .tabela-servicos td {
+      padding: 15px 16px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .tabela-servicos tr:nth-child(even) td {
+      background: #f5f5f5;
+    }
+
+    .tabela-servicos tr:last-child td {
+      border-bottom: 0;
+    }
+    .topo{
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html"><img src="imagens/logo-bololo.png" alt="Logo da Bololo Mecânica"><span>BOLOLO
+        <b>MECÂNICA</b></span></a>
+    <nav aria-label="Menu principal"><a href="index.html">Início</a><a href="conteudo.html">A oficina</a><a
+        class="ativo" href="dados.html">Serviços e preços</a><a class="botao-nav" href="cadastro.html">Agendar
+        atendimento</a></nav>
+  </header>
+  <main class="pagina">
+    <section class="titulo-pagina">
+      <p class="etiqueta">INFORMAÇÕES</p>
+      <h1>Serviços <span>da oficina</span></h1>
+    </section>
+    <div class="tabela-wrap">
+      <table class="tabela-servicos">
+        <thead>
+          <tr>
+            <th>Serviço</th>
+            <th>Descrição</th>
+            <th>Prazo estimado</th>
+            <th>Valor ilustrativo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Troca de óleo</td>
+            <td>Substituição do óleo do motor</td>
+            <td>Até 1 hora</td>
+            <td>R$ 120,00</td>
+          </tr>
+          <tr>
+            <td>Alinhamento</td>
+            <td>Ajuste da geometria das rodas</td>
+            <td>Até 1 hora</td>
+            <td>R$ 90,00</td>
+          </tr>
+          <tr>
+            <td>Balanceamento</td>
+            <td>Equilíbrio do conjunto roda e pneu</td>
+            <td>Até 1 hora</td>
+            <td>R$ 80,00</td>
+          </tr>
+          <tr>
+            <td>Revisão básica</td>
+            <td>Verificação de itens essenciais</td>
+            <td>Até 2 horas</td>
+            <td>R$ 180,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <footer>
+    <p>© 2026 <strong>Bololo Mecânica</strong></p>
+    <p>Qualidade, cuidado e confiança.</p>
+  </footer>
+</body>
+
+</html>

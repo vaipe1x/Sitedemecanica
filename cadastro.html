@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bololo Mecânica | Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html"><img src="imagens/logo-bololo.png" alt="Logo da Bololo Mecânica"><span>BOLOLO
+        <b>MECÂNICA</b></span></a>
+    <nav aria-label="Menu principal"><a href="index.html">Início</a><a href="conteudo.html">A oficina</a><a
+        href="dados.html">Serviços e preços</a><a class="botao-nav ativo" href="cadastro.html">Agendar atendimento</a>
+    </nav>
+  </header>
+  <main class="pagina">
+    <section class="titulo-pagina">
+      <p class="etiqueta">FALE COM A GENTE</p>
+      <h1>Solicite seu <span>atendimento</span></h1>
+      <p>Preencha os campos abaixo para registrar seu interesse.</p>
+    </section>
+    <form id="formulario" class="formulario" novalidate>
+      <div class="form-grid">
+        <div class="campo">
+          <label for="nome">Nome completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required minlength="3">
+        </div>
+        <div class="campo">
+          <label for="telefone">Telefone *</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(61) 99999-9999" required pattern="[0-9()\s+-]{8,20}">
+        </div>
+        <div class="campo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+        </div>
+        <div class="campo">
+          <label for="veiculo">Modelo do veículo *</label>
+          <input type="text" id="veiculo" name="veiculo" placeholder="Ex.: Gol 2018" required>
+        </div>
+        <div class="campo">
+          <label for="ano">Ano do veículo</label>
+          <input type="number" id="ano" name="ano" min="1950" max="2026" placeholder="Ex.: 2018">
+        </div>
+        <div class="campo">
+          <label for="servico">Serviço desejado *</label>
+          <select id="servico" name="servico" required>
+            <option value="">Selecione</option>
+            <option>Troca de óleo</option>
+            <option>Alinhamento</option>
+            <option>Balanceamento</option>
+            <option>Revisão</option>
+            <option>Diagnóstico</option>
+            <option>Outro</option>
+          </select></div>
+        <div class="campo">
+          <label for="data">Data desejada *</label>
+          <input type="date" id="data" name="data" required>
+        </div>
+        <div class="campo">
+          <label for="horario">Preferência de horário</label>
+          <input type="time" id="horario" name="horario">
+        </div>
+        <div class="campo">
+          <label for="cor">Cor do veículo</label>
+          <input type="color" id="cor" name="cor" value="#d9232e">
+        </div>
+      </div>
+      <fieldset class="grupo">
+        <legend>Tipo de atendimento</legend>
+        <label class="opcao">
+          <input type="radio" name="tipo" value="Orçamento" required> Solicitar orçamento
+        </label>
+        <label class="opcao">
+          <input type="radio" name="tipo" value="Agendamento"> Agendar serviço
+        </label>
+      </fieldset>
+      <div class="campo">
+        <label for="mensagem">Conte um pouco sobre o problema</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva o que está acontecendo com o veículo..."></textarea></div>
+      <div class="campo">
+        <label for="arquivo">Foto do veículo (opcional)</label>
+        <input type="file" id="arquivo" name="arquivo" accept="image/*">
+      </div>
+      <label class="opcao aceite">
+        <input type="checkbox" id="autorizacao" required> Confirmo que os dados informados
+        estão corretos. *</label>
+      <p class="legenda-form">* Campos obrigatórios.</p>
+      <button class="btn" type="submit">Enviar solicitação</button>
+      <p id="mensagem-status" class="mensagem-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <footer>
+    <p>© 2026 <strong>Bololo Mecânica</strong></p>
+    <p>Qualidade, cuidado e confiança.</p>
+  </footer>
+</body>
+</html>
